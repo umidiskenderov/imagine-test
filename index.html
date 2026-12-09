@@ -85,7 +85,7 @@ const X=[
 [42,"The boy ________ video games when he got the message.","t","was+playing"],
 [43,"Put the words in order to make a sentence: is / who / people / a doctor / helps / a professional / sick / .","t","=a doctor is a professional who helps sick people|=a professional who helps sick people is a doctor"],
 [44,"I don't have plans for this weekend. I think I ________ stay home.","t","=will|='ll|=ll"]]]];
-const CFG={url:"PASTE_APPS_SCRIPT_URL_HERE",token:"CHANGE_ME"};
+const CFG={url:"https://script.google.com/macros/s/AKfycbxSS0KuE5_tDwGgvKWQ26hWfSFh9dazma9o44E2Nhw4QZthRkKfXTNP_jh-w___3yf0/exec",token:"Acepass2049"};
 const nz=s=>(s||"").toLowerCase().replace(/[\u2019`]/g,"'").replace(/[^a-z0-9': ]/g,"").replace(/\s+/g," ").trim();
 const fx=s=>s.replace(/'/g,"\u2019");
 const mark=(q,a)=>q[2]==="c"?(a===q[3]?1:0):(q[3].split("+").every(g=>g.split("|").some(x=>x[0]==="="?nz(a)===nz(x.slice(1)):nz(a).includes(nz(x))))?1:0);
